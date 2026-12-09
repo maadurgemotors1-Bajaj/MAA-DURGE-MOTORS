@@ -183,7 +183,7 @@ footer{font-size:11px;color:#98a2b3;text-align:center;padding:18px}
 const KEY='maaDurgeDemoV1';
 let db=JSON.parse(localStorage.getItem(KEY)||'{"vehicles":[],"partsSales":[],"jobs":[],"stock":[],"accounts":[],"verifications":[]}');
 ['vehicles','partsSales','jobs','stock','accounts','verifications','employees','attendance','salaryPayments'].forEach(k=>db[k]=db[k]||[]);
-const firebaseConfig={apiKey:"AIzaSyA96Kj2zRKmkVeO3bnG-F7T5iEkqSruoc",authDomain:"maa-durge-motors.firebaseapp.com",projectId:"maa-durge-motors",storageBucket:"maa-durge-motors.firebasestorage.app",messagingSenderId:"577465301831",appId:"1:577465301831:web:d2cd35a62813ec1de7ea62",measurementId:"G-MVDKE2BRVW"};
+const firebaseConfig={apiKey:"AIzaSyA96Kj2zRKmkVeO3bnG-nF7T5iEkqSruoc",authDomain:"maa-durge-motors.firebaseapp.com",projectId:"maa-durge-motors",storageBucket:"maa-durge-motors.firebasestorage.app",messagingSenderId:"577465301831",appId:"1:577465301831:web:d2cd35a62813ec1de7ea62",measurementId:"G-MVDKE2BRVW"};
 const OWNER_UID="FR4pk9zACuf53bkp0iIhdbhSNzD3";
 let auth=null,cloud=null,currentUser=null,cloudReady=false,cloudBusy=false;
 try{firebase.initializeApp(firebaseConfig);auth=firebase.auth();cloud=firebase.firestore();}catch(e){console.error(e)}
